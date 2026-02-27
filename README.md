@@ -1,10 +1,10 @@
-# 📊 Dataset Quality Audit Tool
+# Dataset Quality Audit Tool
 
 A Python tool for auditing dataset quality in data licensing workflows. Built to evaluate incoming datasets from vendors before approving them for use in AI training pipelines.
 
 ---
 
-## 🔍 What It Does
+## What It Does
 
 When a data vendor submits a dataset for licensing, this tool automatically:
 
@@ -16,7 +16,7 @@ When a data vendor submits a dataset for licensing, this tool automatically:
 
 ---
 
-## 🚨 Why This Matters
+## Why This Matters
 
 In data licensing, quality issues have real consequences:
 
@@ -29,14 +29,14 @@ In data licensing, quality issues have real consequences:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3
 - pandas
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 **1. Clone the repository**
 ```bash
@@ -62,7 +62,7 @@ The script prints a full audit report to the console and saves `audit_report.csv
 
 ---
 
-## 📋 Sample Output
+## Sample Output
 
 ```
 ==================================================
@@ -100,7 +100,7 @@ Low word count under 500 (1 rows)
 
 ---
 
-## 📁 Files
+## Files
 
 | File | Description |
 |---|---|
@@ -110,7 +110,7 @@ Low word count under 500 (1 rows)
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [ ] Add date format validation
 - [ ] Add configurable quality thresholds
@@ -120,7 +120,7 @@ Low word count under 500 (1 rows)
 
 ---
 
-## 👤 Author
+## Author
 
 **sapanagc** — Aspiring Data Licensing Analyst  
 Learning Python · Pandas · SQL for AI data licensing roles
